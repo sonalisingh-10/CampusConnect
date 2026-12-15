@@ -72,15 +72,16 @@ Allows recruiters to post job opportunities and manage applicants.
 
 To provide an integrated digital platform that reduces manual administrative work and improves communication between educational institutions, students, and recruiters.
 
-## Author
+## Development Team
 
-**Sonali Kumari Singh**
+CampusConnect was developed as a collaborative academic project by a team of three members.
 
-B.Tech – Electronics and Communication Engineering
+| Team Member | GitHub Profile |
+|-------------|----------------|
+| Sonali Kumari Singh | [GitHub](https://github.com/sonalisingh-10) |
+| Riya Yadav | [GitHub](https://github.com/Riya-codes11) |
+| S M Musharique Tajdar | [GitHub](https://github.com/tajdarmusharique55-aec) |
 
-- GitHub: https://github.com/sonalisingh-10
-- LinkedIn: https://www.linkedin.com/in/sonalikumarisingh
+## Team Collaboration
 
----
-
-Developed as an academic project to demonstrate Java web development, database integration, and practical software development skills.
+The project was developed through collaborative efforts involving application design, Java web development, database integration, testing, and documentation.
